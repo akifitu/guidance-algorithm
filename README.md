@@ -1,6 +1,23 @@
 # Guidance Algorithm Simulator
 
+<p align="center">
+  <img src="./docs/assets/cover.svg" alt="Guidance Algorithm Simulator cover" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/PN-f59e0b?style=for-the-badge" alt="PN" />
+  <img src="https://img.shields.io/badge/APN-ef4444?style=for-the-badge" alt="APN" />
+  <img src="https://img.shields.io/badge/CLOS-334155?style=for-the-badge" alt="CLOS" />
+</p>
+
 A 2D missile-target engagement simulator implementing four classical **guidance laws** for interceptor/missile flight path control.
+
+## Demo Preview
+
+<p align="center">
+  <img src="./docs/assets/demo.svg" alt="Guidance Algorithm Simulator demo animation" width="100%" />
+</p>
 
 ## Guidance Laws Implemented
 

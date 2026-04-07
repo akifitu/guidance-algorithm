@@ -1,0 +1,23 @@
+<svg width="1200" height="600" viewBox="0 0 1200 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="600" rx="24" fill="#130E12"/>
+  <rect x="28" y="28" width="1144" height="544" rx="20" fill="#18181B" stroke="#3F3F46"/>
+  <text x="64" y="86" fill="#F8FAFC" font-size="34" font-weight="700" font-family="Segoe UI, Arial, sans-serif">GUIDANCE COMPARISON</text>
+  <text x="64" y="124" fill="#A1A1AA" font-size="20" font-family="Segoe UI, Arial, sans-serif">Pure Pursuit, PN, APN, and CLOS shown as animated intercept behavior.</text>
+  <path d="M110 490C270 440 410 370 550 270C692 170 844 118 1042 106" stroke="#F59E0B" stroke-width="6" stroke-linecap="round" stroke-dasharray="10 10"/>
+  <path d="M110 490C260 420 410 314 554 214C690 120 840 102 1042 106" stroke="#EF4444" stroke-width="6" stroke-linecap="round" opacity="0.84"/>
+  <circle cx="110" cy="490" r="18" fill="#F8FAFC">
+    <animate attributeName="cx" values="110;220;332;446;560" dur="4s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="490;430;358;288;220" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1042" cy="106" r="20" fill="#F59E0B">
+    <animate attributeName="cx" values="1042;1016;990;966;942" dur="4s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="106;118;134;148;162" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="944" cy="162" r="64" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="4"/>
+  <g font-family="Consolas, Menlo, monospace" font-size="22" font-weight="700">
+    <text x="80" y="208" fill="#F59E0B">PN   MISS 04M</text>
+    <text x="80" y="248" fill="#EF4444">APN  MISS 01M</text>
+    <text x="80" y="288" fill="#A1A1AA">CLOS MISS 18M</text>
+    <text x="80" y="328" fill="#A1A1AA">PP   MISS 42M</text>
+  </g>
+</svg>

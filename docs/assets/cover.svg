@@ -1,0 +1,33 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="48" y1="44" x2="1224" y2="690" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#130E12"/>
+      <stop offset="1" stop-color="#3B1F1F"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1046 112) rotate(90) scale(236 280)">
+      <stop stop-color="#F59E0B" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(244 648) rotate(90) scale(190 320)">
+      <stop stop-color="#EF4444" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#EF4444" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#FFFFFF" stroke-opacity="0.05"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="720" rx="30" fill="url(#bg)"/>
+  <rect width="1280" height="720" rx="30" fill="url(#grid)"/>
+  <ellipse cx="1046" cy="112" rx="280" ry="236" fill="url(#glow)"/>
+  <ellipse cx="244" cy="648" rx="320" ry="190" fill="url(#glow2)"/>
+  <rect x="56" y="54" width="560" height="612" rx="28" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  <text x="92" y="112" fill="#CBD5E1" font-size="24" font-weight="600" font-family="Segoe UI, Arial, sans-serif">Missile-target engagement analysis</text>
+  <text x="92" y="176" fill="#F8FAFC" font-size="58" font-weight="700" font-family="Segoe UI, Arial, sans-serif">Guidance Algorithm</text><text x="92" y="238" fill="#F8FAFC" font-size="58" font-weight="700" font-family="Segoe UI, Arial, sans-serif">Simulator</text>
+  <text x="92" y="320" fill="#CBD5E1" font-size="24" font-weight="500" font-family="Segoe UI, Arial, sans-serif">Pure Pursuit, PN, APN, and CLOS guidance laws compared through 2D intercept simulation.</text>
+  <rect x="92" y="352" width="48" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.16"/><text x="112" y="377" fill="#E2E8F0" font-size="18" font-weight="600" font-family="Segoe UI, Arial, sans-serif">PN</text><rect x="154" y="352" width="59" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.16"/><text x="174" y="377" fill="#E2E8F0" font-size="18" font-weight="600" font-family="Segoe UI, Arial, sans-serif">APN</text><rect x="227" y="352" width="70" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.16"/><text x="247" y="377" fill="#E2E8F0" font-size="18" font-weight="600" font-family="Segoe UI, Arial, sans-serif">CLOS</text>
+  <rect x="92" y="450" width="154" height="98" rx="22" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.14"/><text x="112" y="488" fill="#94A3B8" font-size="17" font-weight="600" font-family="Segoe UI, Arial, sans-serif">DOMAIN</text><text x="112" y="530" fill="#FFFFFF" font-size="29" font-weight="700" font-family="Segoe UI, Arial, sans-serif">GUIDANCE</text><rect x="262" y="450" width="154" height="98" rx="22" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.14"/><text x="282" y="488" fill="#94A3B8" font-size="17" font-weight="600" font-family="Segoe UI, Arial, sans-serif">OUTPUT</text><text x="282" y="530" fill="#FFFFFF" font-size="29" font-weight="700" font-family="Segoe UI, Arial, sans-serif">TRAJECTORIES</text><rect x="432" y="450" width="154" height="98" rx="22" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.14"/><text x="452" y="488" fill="#94A3B8" font-size="17" font-weight="600" font-family="Segoe UI, Arial, sans-serif">STACK</text><text x="452" y="530" fill="#FFFFFF" font-size="29" font-weight="700" font-family="Segoe UI, Arial, sans-serif">PYTHON</text>
+  <rect x="664" y="54" width="560" height="612" rx="28" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  <text x="706" y="106" fill="#E2E8F0" font-size="22" font-weight="600" font-family="Consolas, Menlo, monospace">portfolio.view()</text>
+  <text x="706" y="140" fill="#94A3B8" font-size="18" font-weight="500" font-family="Segoe UI, Arial, sans-serif">Structured technical showcase designed for GitHub review.</text>
+  <path d="M760 542C850 470 932 400 1020 314C1098 238 1140 202 1180 178" stroke="#F59E0B" stroke-width="6" stroke-linecap="round"/><path d="M760 542C850 514 946 466 1048 372C1120 306 1160 236 1188 176" stroke="#EF4444" stroke-width="6" stroke-linecap="round" stroke-dasharray="10 10"/><circle cx="760" cy="542" r="14" fill="#F8FAFC"/><circle cx="1188" cy="176" r="18" fill="#EF4444"/><circle cx="1084" cy="264" r="12" fill="#F59E0B"/><circle cx="1188" cy="176" r="66" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="4"/>
+</svg>
